@@ -1,3 +1,5 @@
+
+
 # 个人前端工程师开发工具记录
 
 [github地址](https://github.com/yyman001/web_tools)
@@ -27,7 +29,7 @@
 方法一： nvm 安装（官网默认下载安装即可）， 找node 官网找到需要安装的 [node version](https://nodejs.org/en/download/releases/)，另外一个版本切换工具[n](https://github.com/tj/n)
 使用命令行
 ```cmd
-# 查看安装node 12.22.6, 64位版本
+# 安装node 12.22.6 64位版本
 nvm install 12.22.6 64
 # 查看已安装的node版本列表
 nvm list
